@@ -1,0 +1,5 @@
+{
+  "name": "Gemini PairPulse",
+  "description": "A sophisticated pair trading dashboard using Binance real-time data, TradingView charts, and Gemini AI for market sentiment analysis. Track spreads, moving averages, and identify arbitrage opportunities across crypto pairs.",
+  "requestFramePermissions": []
+}
